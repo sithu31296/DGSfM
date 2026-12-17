@@ -49,27 +49,6 @@ def eval_scene(run_name="ours"):
     metric.create_result_table(results, "ETH3D")
 
 if __name__ == '__main__':
-    # run_name = "ours"
-    # run_name = 'ours_aliked_lightglue'
-    # run_name = "ours_loma_loma"
-    # run_name = "ours_loma_lomab_gtk"
-    # run_name = "ours_MoGev2K_RoMav2_gtK"
     run_name = "ours_MoGev2_RoMav2"
-    # run_name = "ours_MoGev2_RoMav1"
-
-    # run_name = "colmap/0"
-    # run_name = "glomap_aliked_lightglue/0"
-    # run_name = "glomap_loma_lomag/0"
-
-    # run_name = "instantsfm_sift_nn/0"
-    # run_name = "instantsfm_aliked_lightglue/0"
-    # run_name = "instantsfm_loma_lomab/0"
-
-    # run_name = "mpsfm_sp_roma_gt/rec"
-
-    # run_name = "colmap_gt"
-
-    # run_name = "da3"
-
-    # eval_dataset(run_name)
-    eval_scene(run_name)
+    eval_dataset(run_name)
+    # eval_scene(run_name)

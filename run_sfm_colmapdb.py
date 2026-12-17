@@ -132,7 +132,6 @@ class DGSfM:
 
     def run_mapping_on_dataset(self, dataset: COLMAPDataset):
         for scene in dataset:
-            if scene.scene_name in ['bridge', 'botanical_garden', 'boulders', 'courtyard']: continue
             self.run_mapping(scene, dataset.name)
 
     def run_mapping_on_scene(self, scene_name: str, dataset: COLMAPDataset):

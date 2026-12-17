@@ -1,4 +1,6 @@
 # DGSfM: Depth-Guided Scale-Aware Global Structure-from-Motion
+Sithu Aung, Viktor Kocur, Yaqing Ding, Torsten Sattler, Zuzana Kukelova<br>
+[Paper](https://arxiv.org/abs/2607.09507) | [Project page](https://dgsfm.github.io/) <br>
 
 DGSfM reconstructs a scene from an unordered image collection. It combines monocular depth, local or dense image correspondences, depth-aware relative pose estimation, and scaled-depth guided global optimization to produce a COLMAP-format reconstruction.
 
@@ -257,3 +259,17 @@ If your collection has no ground-truth COLMAP model, the reconstruction is still
 - **Missing Doppelgangers++ checkpoint:** confirm the exact path is `third_party/checkpoints/checkpoint-dg.pth`, or disable disambiguation in the YAML configuration.
 - **Out-of-memory during matching:** lower `viewgraph.num_feats`, use `matching_type: sequential`, or use a smaller depth/matching model.
 - **No CUDA device available:** DGSfM's supplied models and defaults target `cuda`; use a CUDA-enabled PyTorch environment. -->
+
+
+## Citation
+
+```bibtex
+@InProceedings{Aung_2026_ACCV,
+    author    = {Aung, Sithu and Kocur, Viktor and Ding, Yaqing and Sattler, Torsten and Kukelova, Zuzana},
+    title     = {DGSfM: Depth-Guided Scale-Aware Global Structure-from-Motion},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {50-67}
+}
+```
